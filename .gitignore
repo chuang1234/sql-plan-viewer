@@ -1,0 +1,17 @@
+# Wails 构建产物
+build/bin/
+
+# 演示库与本地调试截图（演示库建议作为 Release 附件，不进 git）
+build/demo.db
+build/s1.png
+build/shot.png
+build/shot5.png
+build/shot5.jpg
+
+# 前端依赖与产物
+node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
